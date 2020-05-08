@@ -9,7 +9,7 @@ Este documento tem como objetivo fornecer uma visão geral do sistema SWAP, abra
 Este documento fornecerá uma visão do SWAP, sistema este que será concebido para auxiliar a amostragem dos produtos da empresa SWAP, que atua no ramo de móveis planejados na região do Distrito Federal e entorno.
 
 ## Visão Geral
-####Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
+###Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
 
 **Posicionamento** – Esta seção fornece informações acerca das oportunidades de negócios, problema da organização e da sentença de posição do produto.
 
@@ -48,7 +48,7 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 **Que:** tem problemas a longo prazo, como ansiedade, depressão, dificuldades financeiras, convivência estressante com familiares ou no trabalho.
 
-**O SWAP - Sistema de Aconselhamento Psiquiátrico, :** uma aplicação web.
+**O SWAP - Sistema de Aconselhamento Psiquiátrico :** uma aplicação web.
 
 **que:** traz posts com dicas, novas rotinas e oferece ajuda especialista, através do nosso Website.
 
