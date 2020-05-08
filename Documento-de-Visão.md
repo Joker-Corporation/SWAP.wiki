@@ -113,24 +113,33 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 ## Resumo dos Usuários
 
-**Nome:** Cliente
+**Nome:** Cliente Cliente
 
-**Descrição:** Interessado na compra dos produtos disponíveis pela Arcoplan.
+**Descrição:** Usuário que em optou em adquirir auto ajuda de um especialista.
 
 **Responsabilidades:** 
 
-  * Solicitar o pedido de uma visita ao dono;
-  * Solicitar visita para manutenção.
+  * Acessar as publicações.
 
-**Envolvido:** Dono: por receber o pedido de uma visita do cliente.
+"**Envolvido:** Dono: por receber o pedido de uma visita do cliente."
+
+**Nome:** Cliente Final
+
+**Descrição:** Cliente que terá acesso às publicações do SWAP.
+
+**Responsabilidades:** 
+
+  * Acessar as publicações.
+
+"**Envolvido:** Dono: por receber o pedido de uma visita do cliente."
 
 ## Perfis dos Envolvidos
 
-* **Dono da Arcoplan**
+* **Administrador do Sistema**
 
-   **Representante:** José Cleiton.
+   **Representante:** Administrador.
 
-   **Descrição:** Pessoa física ao qual possui domínio gerencial e financeiro sobre as aquisições da Arcoplan.
+   **Descrição:** Pessoa física ao qual possui domínio gerencial e financeiro sobre as aquisições da SWAP.
 
    **Tipo:** Especialista no contexto do negócio.
 
@@ -144,11 +153,9 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 * **Desenvolvedores**
 
-   **Representante:** Ebenezer Andrade, Omar Junior, Vinicius Bandeira e Matheus Silva
+   **Representante:** Caio Villar, Carlos Vinicius, Israel Almeida, João Victor Bueno e João Vitor Oliveira.
 
    **Descrição:** Equipe de desenvolvimento, gestão e implantação da aplicação.
-
-   **Tipo:** Estudantes de graduação em Engenharia de Software
 
    **Responsabilidades:** Responsáveis por desenvolver e dar manutenção à aplicação.
 
@@ -166,9 +173,9 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 * **Cliente**
 
-   **Descrição:** Cliente Interessado na aquisição dos serviços de projeto/montagem de um movél planejamento e serviços de manutenção dos moveis que foram desenvolvidos pela Arcoplan.
+   **Descrição:** Cliente Interessado na aquisição dos serviços de projeto/montagem de um movél planejamento e serviços de manutenção dos moveis que foram desenvolvidos pela SWAP.
 
-   **Tipo:** Interessado na compra dos produtos disponíveis pela Arcoplan.
+   **Tipo:** Interessado nas publicações e ofertas de consulta que o site oferece.
 
    **Responsabilidades:** Responsáveis por desenvolver e dar manutenção à aplicação.
 
