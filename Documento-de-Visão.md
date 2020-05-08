@@ -189,13 +189,24 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 ## Principais Necessidades dos Usuários ou dos Envolvidos
 
-Atualmente o sistema que a Arcoplan possui, não trás uma visão ao cliente dos serviços prestados pela empresa e a comunicação entre cliente e empresa é realizada somente por telefone ou contato por e-mail diretamente ao dono da Arcoplan. Deixando então o sistema atual da empresa praticamente sem uso, pois não consegue atrair de forma o cliente a utiliza-lo. A tabela abaixo descreve as necessidades do cliente, bem como a solução atual e uma solução proposta.
-
-| Necessidade | *Prioridade | Solução Atual | Solução Proposta |
+| Necessidade | *Prioridade | Features | Liberação planejada |
 | ------------- |:-------------:| ----- | ----- |
-| Apresentar informações dos serviços prestados pela empresa | Alta | Sistema apresenta somente imagens, sem detalhes do projeto (Ex: Custo, descrição) | Promover um ambiente mais interativo, ao qual o usuário poss visualizar as caracteristicas do projeto. |
-| Possibilitar que o usuário envie uma solicitação de visita | Média | O sistema atual oferece a possibilidade de fazer um orçamento online que não funciona corretamente. | Prover a funcionalidade de solicitar a visita de um funcionário da empresa à residência do cliente, seja para fazer um orçamento ou para fazer manutenção. |
-| Entender visão do cliente a respeito dos produtos da Arcoplan | Baixa | Não possui | Registrar comentários e apresenta-los com a aprovação do administrador. |
+| Encontrar publicações | 
+Média/Alta |
+ - Apresentar consulta a publicações
+ - Apresenta principais publicações
+ - Indicar publicações
+ - Apresenta clínicas parceiras | 
+Integrante do grupo |
+| Fornecer dados pra cadastro | 
+Alta/Alta |
+ - Manter clínica
+ - Manter especialista
+ - Manter usuário | 
+Integrante do grupo |
+| Mostrar publicações | Média/Alta |  - Apresentar publicação - Informar se publicação foi útil - Implementar seleção de auto ajuda | Integrante do grupo |
+| Conectar clínica a usuário | Alta/Alta |  - Selecionar clínica - Selecionar consulta - Confirmar | Integrante do grupo |
+| Organizar auto ajuda | Alta/Alta |  - Realizar consulta - Enviar relatório de consulta | Integrante do grupo |
 
  *A prioridade das necessidades se dão a partir da importância relativa das mesmas para os envolvidos no projeto. Podendo ser: Alta, média e baixa.
 
@@ -221,7 +232,7 @@ O acesso as funcionalidades do sistema dependerão de uma conexão com a interne
 A seguir é apresentada uma tabela contendo os principais recursos do ArcoplanVirtual.
 
 | Recurso | Descrição |
-| ------------- |:-------------:| -----| -----|
+| ------------- |:-------------:|
 | Visualização do catálago de produtos | O sistema fornecerá um catálago de produtos que facilitará a visualização por parte do cliente dos produtos fabricados pela empresa. |
 | Solicitação de visitas | O sistema disponibizará um mecanismo de solicitação de visitas técnicas ou de manutenção, para que um cliente possa solicitar a visita de um funcionario da empresa para ir até sua residência. |
 
