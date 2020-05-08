@@ -91,26 +91,6 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
    * Disponibilizar post de auto ajuda.
    * Responder formulários de usuários.
 
-* **Quarto envolvido**
-
-   **Nome:** Usuário Cliente
-
-   **Descrição:** Usuário que em optou em adquirir auto ajuda de um especialista.
-
-   **Responsabilidades:** 
-
-   * Acessar as publicações.
-
-* **Quinto envolvido**
-
-   **Nome:** Usuário Final
-
-   **Descrição:** Cliente que terá acesso às publicações do SWAP.
-
-   **Responsabilidades:** 
-
-   * Acessar as publicações.
-
 ## Resumo dos Usuários
 
 **Nome:** Cliente Cliente
@@ -191,34 +171,20 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 | Necessidade | *Prioridade | Features | Liberação planejada |
 | ------------- |:-------------:| ----- | ----- |
-| Encontrar publicações | 
-Média/Alta |
- - Apresentar consulta a publicações
- - Apresenta principais publicações
- - Indicar publicações
- - Apresenta clínicas parceiras | 
-Integrante do grupo |
-| Fornecer dados pra cadastro | 
-Alta/Alta |
- - Manter clínica
- - Manter especialista
- - Manter usuário | 
-Integrante do grupo |
-| Mostrar publicações | Média/Alta |  - Apresentar publicação - Informar se publicação foi útil - Implementar seleção de auto ajuda | Integrante do grupo |
-| Conectar clínica a usuário | Alta/Alta |  - Selecionar clínica - Selecionar consulta - Confirmar | Integrante do grupo |
-| Organizar auto ajuda | Alta/Alta |  - Realizar consulta - Enviar relatório de consulta | Integrante do grupo |
+| Encontrar publicações | Média/Alta | Apresentar consulta a publicações; Apresenta principais publicações; Indicar publicações; Apresenta clínicas parceiras | Integrante do grupo |
+| Fornecer dados pra cadastro | Alta/Alta | Manter clínica; Manter especialista; Manter usuário | Integrante do grupo |
+| Mostrar publicações | Média/Alta | Apresentar publicação; Informar se publicação foi útil; Implementar seleção de auto ajuda | Integrante do grupo |
+| Conectar clínica a usuário | Alta/Alta | Selecionar clínica; Selecionar consulta; Confirmar | Integrante do grupo |
+| Organizar auto ajuda | Alta/Alta | Realizar consulta; Enviar relatório de consulta | Integrante do grupo |
+
 
  *A prioridade das necessidades se dão a partir da importância relativa das mesmas para os envolvidos no projeto. Podendo ser: Alta, média e baixa.
 
 # Visão Geral do Produto
 
-## Perspectiva do Produto
-
-O site irá auxiliar na divulgação dos produtos e trabalhos realizados pela Arcoplan apresentando o conteúdo através de mídias (imagem, vídeo). A aplicação visa também facilitar o contato inicial entre o cliente e a empresa possibilitando a requisição de uma visita para um possível fechamento de contrato. O ArcoplanVirtual terá seu funcionamento independente de quaisquer aplicações externas.
-
 ## Suposições e Dependências
 
-O ArcoplanVirtual necessitará de um servidor web para estar disponível aos usuários. Desta forma, para a utilização da aplicação é necessário que a máquina do cliente contenha um navegador web (browser) compatível como os padrões:
+O SWAP necessitará de um servidor web para estar disponível aos usuários. Desta forma, para a utilização da aplicação é necessário que a máquina do cliente contenha um navegador web (browser) compatível como os padrões:
 
   * HTML;
   * JAVA;
@@ -227,24 +193,8 @@ O ArcoplanVirtual necessitará de um servidor web para estar disponível aos usu
 
 O acesso as funcionalidades do sistema dependerão de uma conexão com a internet.
 
-# Recursos do Produto
-
-A seguir é apresentada uma tabela contendo os principais recursos do ArcoplanVirtual.
-
-| Recurso | Descrição |
-| ------------- |:-------------:|
-| Visualização do catálago de produtos | O sistema fornecerá um catálago de produtos que facilitará a visualização por parte do cliente dos produtos fabricados pela empresa. |
-| Solicitação de visitas | O sistema disponibizará um mecanismo de solicitação de visitas técnicas ou de manutenção, para que um cliente possa solicitar a visita de um funcionario da empresa para ir até sua residência. |
-
 # Restrições
 
 # Outros Requisitos do Produto
 
 Os requisitos que não refletem funcionalidades do sistema, tais como: usabilidade, confiabilidade, desempenho e suportabilidade se encontram no documento Especificão Suplementar <Hiperlink>.
-
-# Requisitos de Documentação
-
-## Ajuda Online
-
-A ajuda On-line do ArcoplanVirtual estará disponível através do link: <Link_da_ajuda_online>
-
