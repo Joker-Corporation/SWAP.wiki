@@ -93,7 +93,7 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 ## Resumo dos Usuários
 
-**Nome:** Usuário Cliente
+**Nome:** Cliente
 
 **Descrição:** Usuário que em optou em adquirir auto ajuda de um especialista.
 
