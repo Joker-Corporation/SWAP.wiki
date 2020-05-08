@@ -93,19 +93,9 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 ## Resumo dos Usuários
 
-**Nome:** Cliente Cliente
+**Nome:** Usuário Cliente
 
 **Descrição:** Usuário que em optou em adquirir auto ajuda de um especialista.
-
-**Responsabilidades:** 
-
-  * Acessar as publicações.
-
-"**Envolvido:** Dono: por receber o pedido de uma visita do cliente."
-
-**Nome:** Cliente Final
-
-**Descrição:** Cliente que terá acesso às publicações do SWAP.
 
 **Responsabilidades:** 
 
