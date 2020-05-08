@@ -221,7 +221,7 @@ O acesso as funcionalidades do sistema dependerão de uma conexão com a interne
 A seguir é apresentada uma tabela contendo os principais recursos do ArcoplanVirtual.
 
 | Recurso | Descrição |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| -----| -----|
 | Visualização do catálago de produtos | O sistema fornecerá um catálago de produtos que facilitará a visualização por parte do cliente dos produtos fabricados pela empresa. |
 | Solicitação de visitas | O sistema disponibizará um mecanismo de solicitação de visitas técnicas ou de manutenção, para que um cliente possa solicitar a visita de um funcionario da empresa para ir até sua residência. |
 
