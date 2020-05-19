@@ -1,12 +1,12 @@
-# Sistema Web de Aconselhamento Psicológico
+# Web Mental Healthy
 
 # Introdução
 
 ## Finalidade
-Este documento tem como objetivo fornecer uma visão geral do sistema SWAP, abrangendo coleta, análise e definição das necessidades e recursos necessários aos envolvidos e usuários finais. As informações contidas neste documento visam estabelecer subsídios para a modelagem do sistema, incluindo desde a descrição do problema ao requisitos do sistema. Os detalhes de como o SWAP  satisfará essas necessidades são descritos na visão geral do produto e em outros requisitos do produto.
+Este documento tem como objetivo fornecer uma visão geral da Web Mental Healthy, abrangendo coleta, análise e definição das necessidades e recursos necessários aos envolvidos e usuários finais. As informações contidas neste documento visam estabelecer subsídios para a modelagem do sistema, incluindo desde a descrição do problema ao requisitos do sistema. Os detalhes de como a Web Mental Healthy  satisfará essas necessidades são descritos na visão geral do produto e em outros requisitos do produto.
 
 ## Escopo
-Este documento fornecerá uma visão do SWAP, sistema este que será concebido para auxiliar a amostragem dos produtos da empresa SWAP, que atua no ramo de móveis planejados na região do Distrito Federal e entorno.
+Este documento fornecerá uma visão da Web Mental Healthy, sistema este que será concebido para auxiliar a amostragem dos produtos da empresa Joker Corp., que atua no ramo de móveis planejados na região do Distrito Federal e entorno.
 
 # Visão Geral
 Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
@@ -23,14 +23,12 @@ Este documento está organizado em seções, que estão dispostas da seguinte ma
 
 **Outros Requisitos do Produto** - Nesta seção estarão referenciados os artefatos que documentam os demais requisitos do produto.
 
-**Requisitos de Documentação** - Nesta seção será disponibilizado um link para a ajuda On-line do ArcoplanVirtual.
-
 # Posicionamento
 
 ## Oportunidade de Negócios
 
 A crescente demanda por móveis planejados tem afetado no fortalecimento do mercado desse seguimento e influenciado no surgimento de cada vez mais estabelecimentos com o intuito de suprir essa demanda. Esse aumento de organizações leva a uma maior concorrência fazendo com que cada empresa tenha que procurar uma forma para se destacar.
-Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seus produtos através de uma interface amigável e interativa capaz de induzir o cliente à compra de um produto de um produto da empresa.
+Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos através de uma interface amigável e interativa capaz de induzir o cliente à compra de um produto de um produto da empresa.
 
 ## Descrição do problema
 
@@ -48,7 +46,7 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 **Que:** tem problemas a longo prazo, como ansiedade, depressão, dificuldades financeiras, convivência estressante com familiares ou no trabalho.
 
-**O SWAP - Sistema de Aconselhamento Psiquiátrico :** uma aplicação web.
+**O Web Mental Healthy - Sistema de Aconselhamento Psiquiátrico :** uma aplicação web.
 
 **que:** traz posts com dicas, novas rotinas e oferece ajuda especialista, através do nosso Website.
 
@@ -72,7 +70,7 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
    **Nome:** Clínica Psiquiátrica
 
-   **Descrição:** Cliente do SWAP, interessado em prover suas consultas.
+   **Descrição:** Cliente da Web Mental Healthy, interessado em prover suas consultas.
 
    **Responsabilidades:** 
 
@@ -84,7 +82,7 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
    **Nome:** Psiquiatra Especialista.
 
-   **Descrição:** Psiquiatra da Clínica parceira do SWAP.
+   **Descrição:** Psiquiatra da Clínica parceira da Web Mental Healthy.
 
    **Responsabilidades:** 
 
@@ -109,7 +107,7 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
    **Representante:** Administrador.
 
-   **Descrição:** Pessoa física ao qual possui domínio gerencial e financeiro sobre as aquisições da SWAP.
+   **Descrição:** Pessoa física ao qual possui domínio gerencial e financeiro sobre as aquisições da Web Mental Healthy.
 
    **Tipo:** Especialista no contexto do negócio.
 
@@ -143,17 +141,16 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 
 * **Cliente**
 
-   **Descrição:** Cliente Interessado na aquisição dos serviços de projeto/montagem de um movél planejamento e serviços de manutenção dos moveis que foram desenvolvidos pela SWAP.
+   **Descrição:** Cliente Interessado nas consultas oferecidas pelas clinicas através de seus especialistas prontos realizarem consultas e ajudar na elaboração de publicações desenvolvidas para Web Mental Healthy.
 
-   **Tipo:** Interessado nas publicações e ofertas de consulta que o site oferece.
+   **Tipo:** Interessado nas publicações e consulta que o site oferece.
 
    **Responsabilidades:** Responsáveis por desenvolver e dar manutenção à aplicação.
 
-   * Solicitar uma visita técnica, para equipe da arcoplan possuir insumos para planejar o móvel.
-   * Solicitar uma visita de manutenção, para que a equipe da arcoplan possa realizar a manutenção em um movél desenvolvido pela empresa. 
-   * Consultar catálogo de projetos já realizados pela Arcoplan.
-   * Compartilhar em redes sociais projetos realizados pela Arcoplan.
-     * **Ex:** Imagens disponibilizados no site como imagens de cozinhas, escritórios, etc.
+   * Solicitar uma visita técnica, para equipe da Joker Corp. possuir insumos para planejar o móvel.
+   * Solicitar uma visita de manutenção, para que a equipe da Joker Corp. possa realizar a manutenção em um móvel desenvolvido pela empresa. 
+   * Consultar catálogo de projetos já realizados pela Web Mental Healthy.
+   * Compartilhar em redes sociais projetos realizados pela Web Mental Healthy.
 
    **Envolvimento:** Alto
 
@@ -164,8 +161,12 @@ Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seu
 | Encontrar publicações | Média/Alta | Apresentar consulta a publicações; Apresenta principais publicações; Indicar publicações; Apresenta clínicas parceiras | Integrante do grupo |
 | Fornecer dados pra cadastro | Alta/Alta | Manter clínica; Manter especialista; Manter usuário | Integrante do grupo |
 | Mostrar publicações | Média/Alta | Apresentar publicação; Informar se publicação foi útil; Implementar seleção de auto ajuda | Integrante do grupo |
-| Conectar clínica a usuário | Alta/Alta | Selecionar clínica; Selecionar consulta; Confirmar | Integrante do grupo |
-| Organizar auto ajuda | Alta/Alta | Realizar consulta; Enviar relatório de consulta | Integrante do grupo |
+| Conectar clínica a usuário | Alta/Alta | Selecionar clínica; | Integrante do grupo |
+| Adicionar patrocinador | Alta/Alta | Realizar consulta; Enviar relatório de consulta | Integrante do grupo |
+| Agendar consulta | Media/Alta | Selecionar consulta | Integrante do grupo |
+| Listar consulta | Media/Media | Exibir consultas marcadas | Integrante do grupo |
+| Desmarcar consulta | Media/Alta | Desmarcar todas as consultas; Desmarcar uma consulta | Integrante do grupo |
+| Avaliar consulta | Baixa/Media | Formulário de Avaliação | Integrante do grupo |
 
 
  *A prioridade das necessidades se dão a partir da importância relativa das mesmas para os envolvidos no projeto. Podendo ser: Alta, média e baixa.
@@ -187,4 +188,4 @@ O acesso as funcionalidades do sistema dependerão de uma conexão com a interne
 
 # Outros Requisitos do Produto
 
-Os requisitos que não refletem funcionalidades do sistema, tais como: usabilidade, confiabilidade, desempenho e suportabilidade se encontram no documento Especificão Suplementar <Hiperlink>.
+Os requisitos que não refletem funcionalidades do sistema, tais como: usabilidade, confiabilidade, desempenho e suportabilidade se encontram no documento Especificação Suplementar <Hiperlink>.
