@@ -175,7 +175,7 @@ Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos 
 
 ## Suposições e Dependências
 
-O SWAP necessitará de um servidor web para estar disponível aos usuários. Desta forma, para a utilização da aplicação é necessário que a máquina do cliente contenha um navegador web (browser) compatível como os padrões:
+O Web Mental Healthy necessitará de um servidor web para estar disponível aos usuários. Desta forma, para a utilização da aplicação é necessário que a máquina do cliente contenha um navegador web (browser) compatível como os padrões:
 
   * HTML;
   * JAVA;
