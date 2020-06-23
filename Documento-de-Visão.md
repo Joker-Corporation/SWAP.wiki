@@ -1,12 +1,12 @@
-# Web Mental Healthy
+# Sistema Web de Aconselhamento Psicológico
 
 # Introdução
 
 ## Finalidade
-Este documento tem como objetivo fornecer uma visão geral da Web Mental Healthy, abrangendo coleta, análise e definição das necessidades e recursos necessários aos envolvidos e usuários finais. As informações contidas neste documento visam estabelecer subsídios para a modelagem do sistema, incluindo desde a descrição do problema ao requisitos do sistema. Os detalhes de como a Web Mental Healthy  satisfará essas necessidades são descritos na visão geral do produto e em outros requisitos do produto.
+Este documento tem como objetivo fornecer uma visão geral do Sistema Web de Aconselhamento Psicológico, abrangendo coleta, análise e definição das necessidades e recursos necessários aos envolvidos e usuários finais. As informações contidas neste documento visam estabelecer subsídios para a modelagem do sistema, incluindo desde a descrição do problema ao requisitos do sistema. Os detalhes de como o Sistema Web de Aconselhamento Psicológico  satisfará essas necessidades são descritos na visão geral do produto e em outros requisitos do produto.
 
 ## Escopo
-Este documento fornecerá uma visão da Web Mental Healthy, sistema este que será concebido para auxiliar a amostragem dos produtos da empresa Joker Corp., que atua no ramo de móveis planejados na região do Distrito Federal e entorno.
+Este documento fornecerá uma visão da SWAP, sistema este que será concebido para auxiliar a amostragem dos produtos da empresa Joker Corp., que atua no ramo de móveis planejados na região do Distrito Federal e entorno.
 
 # Visão Geral
 Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
@@ -28,7 +28,7 @@ Este documento está organizado em seções, que estão dispostas da seguinte ma
 ## Oportunidade de Negócios
 
 A crescente demanda por móveis planejados tem afetado no fortalecimento do mercado desse seguimento e influenciado no surgimento de cada vez mais estabelecimentos com o intuito de suprir essa demanda. Esse aumento de organizações leva a uma maior concorrência fazendo com que cada empresa tenha que procurar uma forma para se destacar.
-Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos através de uma interface amigável e interativa capaz de induzir o cliente à compra de um produto de um produto da empresa.
+Nesse contexto, o Sistema Web de Aconselhamento Psicológico tem como proposta apresentar seus produtos através de uma interface amigável e interativa capaz de induzir o cliente à compra de um produto de um produto da empresa.
 
 ## Descrição do problema
 
@@ -46,7 +46,7 @@ Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos 
 
 **Que:** tem problemas a longo prazo, como ansiedade, depressão, dificuldades financeiras, convivência estressante com familiares ou no trabalho.
 
-**O Web Mental Healthy - Sistema de Aconselhamento Psiquiátrico :** uma aplicação web.
+**O SWAP - Sistema de Aconselhamento Psiquiátrico :** uma aplicação web.
 
 **que:** traz posts com dicas, novas rotinas e oferece ajuda especialista, através do nosso Website.
 
@@ -70,7 +70,7 @@ Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos 
 
    **Nome:** Clínica Psiquiátrica
 
-   **Descrição:** Cliente da Web Mental Healthy, interessado em prover suas consultas.
+   **Descrição:** Cliente da SWAP, interessado em prover suas consultas.
 
    **Responsabilidades:** 
 
@@ -82,7 +82,7 @@ Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos 
 
    **Nome:** Psiquiatra Especialista.
 
-   **Descrição:** Psiquiatra da Clínica parceira da Web Mental Healthy.
+   **Descrição:** Psiquiatra da Clínica parceira da SWAP.
 
    **Responsabilidades:** 
 
@@ -107,7 +107,7 @@ Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos 
 
    **Representante:** Administrador.
 
-   **Descrição:** Pessoa física ao qual possui domínio gerencial e financeiro sobre as aquisições da Web Mental Healthy.
+   **Descrição:** Pessoa física ao qual possui domínio gerencial e financeiro sobre as aquisições da SWAP.
 
    **Tipo:** Especialista no contexto do negócio.
 
@@ -141,7 +141,7 @@ Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos 
 
 * **Cliente**
 
-   **Descrição:** Cliente Interessado nas consultas oferecidas pelas clinicas através de seus especialistas prontos realizarem consultas e ajudar na elaboração de publicações desenvolvidas para Web Mental Healthy.
+   **Descrição:** Cliente Interessado nas consultas oferecidas pelas clinicas através de seus especialistas prontos realizarem consultas e ajudar na elaboração de publicações desenvolvidas para SWAP.
 
    **Tipo:** Interessado nas publicações e consulta que o site oferece.
 
@@ -149,8 +149,8 @@ Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos 
 
    * Solicitar uma visita técnica, para equipe da Joker Corp. possuir insumos para planejar o móvel.
    * Solicitar uma visita de manutenção, para que a equipe da Joker Corp. possa realizar a manutenção em um móvel desenvolvido pela empresa. 
-   * Consultar catálogo de projetos já realizados pela Web Mental Healthy.
-   * Compartilhar em redes sociais projetos realizados pela Web Mental Healthy.
+   * Consultar catálogo de projetos já realizados pela SWAP.
+   * Compartilhar em redes sociais projetos realizados pela SWAP.
 
    **Envolvimento:** Alto
 
@@ -175,12 +175,13 @@ Nesse contexto, o Web Mental Healthy tem como proposta apresentar seus produtos 
 
 ## Suposições e Dependências
 
-O Web Mental Healthy necessitará de um servidor web para estar disponível aos usuários. Desta forma, para a utilização da aplicação é necessário que a máquina do cliente contenha um navegador web (browser) compatível como os padrões:
+O Sistema Web de Aconselhamento Psicológico necessitará de um servidor web para estar disponível aos usuários. Desta forma, para a utilização da aplicação é necessário que a máquina do cliente contenha um navegador web (browser) compatível como os padrões:
 
   * HTML;
+  * CSS;
   * JAVA;
   * TCP/IP;
-  * ISDN.
+  * MySQL.
 
 O acesso as funcionalidades do sistema dependerão de uma conexão com a internet.
 
